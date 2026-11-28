@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "Programming Fundamentals",
+    "code": "CS-101",
+    "credits": 3,
+    "instructor": { "name": "Dr. Ahmed Khan", "email": "ahmed@air.edu.pk" }
+  },
+  {
+    "id": 2,
+    "title": "Object Oriented Programming",
+    "code": "CS-201",
+    "credits": 4,
+    "instructor": { "name": "Ms. Sara Ali", "email": "sara@air.edu.pk" }
+  },
+  {
+    "id": 3,
+    "title": "Data Structures",
+    "code": "CS-202",
+    "credits": 3,
+    "instructor": { "name": "Mr. Bilal Shah", "email": "bilal@air.edu.pk" }
+  },
+  {
+    "id": 4,
+    "title": "Database Systems",
+    "code": "CS-301",
+    "credits": 3,
+    "instructor": { "name": "Dr. Ayesha Noor", "email": "ayesha@air.edu.pk" }
+  },
+  {
+    "id": 5,
+    "title": "Web Development",
+    "code": "CS-302",
+    "credits": 3,
+    "instructor": { "name": "Mr. Hamza Raza", "email": "hamza@air.edu.pk" }
+  },
+  {
+    "id": 6,
+    "title": "Artificial Intelligence",
+    "code": "CS-401",
+    "credits": 4,
+    "instructor": { "name": "Dr. Zain Malik", "email": "zain@air.edu.pk" }
+  },
+  {
+    "id": 7,
+    "title": "Computer Networks",
+    "code": "CS-303",
+    "credits": 3,
+    "instructor": { "name": "Ms. Hira Iqbal", "email": "hira@air.edu.pk" }
+  },
+  {
+    "id": 8,
+    "title": "Software Engineering",
+    "code": "CS-304",
+    "credits": 3,
+    "instructor": { "name": "Mr. Usman Tariq", "email": "usman@air.edu.pk" }
+  }
+]
